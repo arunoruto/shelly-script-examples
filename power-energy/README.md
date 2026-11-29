@@ -8,6 +8,7 @@ Use these to monitor consumption, automatically manage loads to stay within powe
 
 | File | Description |
 |------|-------------|
+| [`3em-neutral-current-estimate_vc.shelly.js`](3em-neutral-current-estimate_vc.shelly.js) | Estimates the neutral current of a three-phase EM without an N clamp (e.g. Shelly 3EM-63 Gen3) as the phasor sum of the phase currents and shows it in a Number Virtual Component. An unbalance indicator: 3rd harmonics from electronic loads are not included. |
 | [`advanced-load-shedding.shelly.js`](advanced-load-shedding.shelly.js) | Advanced load shedding with schedule, device, and notification templates built on top of the base load-shedding script. |
 | [`consume-limited-power.shelly.js`](consume-limited-power.shelly.js) | Turns off the output after the accumulated energy consumption since last switch-on exceeds a configurable threshold. |
 | [`failure-monitor.shelly.js`](failure-monitor.shelly.js) | Alerts when measured power drops to 0 while the switch is still on, indicating a possible load failure. |

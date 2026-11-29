@@ -3,6 +3,7 @@
 All notable changes to this project will be documented in this file.
 
 ## 2026-11
+- Add `power-energy/3em-neutral-current-estimate_vc.shelly.js`: estimates the neutral current of three-phase EMs without an N clamp (tested on a Shelly 3EM-63 Gen3) as the phasor sum of the phase currents, using fixed rotation constants instead of trigonometric functions, and publishes it to a "Neutral current" Number Virtual Component via the standard VC helper; documents that 3rd harmonics from electronic loads are not captured
 - Fix the WS90 weather-station Node-RED flow publishing nothing at all: `BLE.CloudRelay.ListInfos` returns `devices` as an array of single-key objects rather than a MAC-keyed map, so the flow's `Object.keys()` lookup compared array indices against the configured MAC and never matched; also replace the BTHome decoder's `* 0.1` / `* 0.01` / `* 0.001` scaling with division, which was pushing binary floating-point artifacts such as `7.1000000000000005` °C and `114.80000000000001` mm onto the Victron dbus. Verified end to end on Venus OS Large with `node-red-contrib-victron` 1.7.29, a Shelly Plug S Gen3 BLE gateway and a live Ecowitt WS90
 - Fix Victron BLE Bridge restarts on firmware that stores null Virtual Component metadata, and prevent incompatible same-name components from consuming duplicate VC slots
 

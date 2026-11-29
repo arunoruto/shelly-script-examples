@@ -1542,6 +1542,12 @@
     "tags": ["networking", "wifi", "provisioning"]
   },
   {
+    "fname": "power-energy/3em-neutral-current-estimate_vc.shelly.js",
+    "title": "3EM neutral current estimate",
+    "description": "Estimates the neutral conductor current of a Shelly 3EM-63 Gen3 (or other three-phase EM without an N clamp) as the phasor sum of the three phase currents and shows it in a Number Virtual Component.",
+    "tags": ["energy", "virtual-components", "monitoring", "energy-meter"]
+  },
+  {
     "fname": "power-energy/advanced-load-shedding.shelly.js",
     "title": "Advanced Load shedding with schedules and notifications",
     "description": "Adds schedule, device, and notification templates and functionality to the original load shedding script.",
